@@ -1,0 +1,35 @@
+use crate::{
+    net_types::{chunk::Chunk, light::Light, packet::Packet, subdata::Subdata},
+    packet::{decode::PacketReader, encode::PacketWriter},
+};
+
+#[derive(Debug, Default, PartialEq,Clone)]
+pub struct UnloadChunk {
+    pub chunk_x: i32,
+    pub chunk_z: i32,
+}
+
+impl UnloadChunk {
+    pub fn new() -> Self {
+        UnloadChunk {
+            chunk_x: 0,
+            chunk_z: 0,
+        }
+    }
+}
+impl Packet for UnloadChunk {
+    fn id(&self) -> u32 {
+        0x21
+    }
+    fn serialize(&self, w: &mut PacketWriter) {
+        w.serialize(&self.chunk_x);
+        w.serialize(&self.chunk_z);
+    }
+    fn deserialize(&mut self, r: &mut PacketReader) {
+        self.chunk_x = r.deserialize();
+        self.chunk_z = r.deserialize();
+    }
+    fn as_any(&self) -> &dyn std::any::Any {
+        self
+    }
+}
