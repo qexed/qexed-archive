@@ -1,0 +1,55 @@
+# Rust / Cargo
+target/
+debug/
+**/*.rs.bk
+**/*.pdb
+**/mutants.out*/
+
+# Local runtime state and user data
+/config.toml
+/eula.txt
+/server.properties
+/log/
+/logs/
+/player/
+/run/
+/world/
+/worlds/
+*.log
+*.log.gz
+
+# IDE and tooling caches
+.vscode/
+.idea/
+.VSCodeCounter/
+.gradle/
+node_modules/
+__pycache__/
+*.pyc
+
+# Other build output directories
+/build/
+/out/
+/dist/
+
+# Local environment and credential files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# OS, editor and temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~

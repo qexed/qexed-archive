@@ -1,0 +1,16 @@
+[package]
+name = "qexed_entity"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+qexed_slot.workspace = true
+anyhow.workspace = true
+bytes.workspace = true 
+serde = { workspace = true, features = ["derive"] }
+crab_nbt = { workspace = true, features = ["serde"] }
+uuid = { workspace = true, features = ["serde","v4"] }
+[dev-dependencies]
+serde = { workspace = true, features = ["derive"] }
+flate2 = "1.0"  # 添加 flate2 用于解压缩 GZip 文件

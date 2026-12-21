@@ -1,0 +1,9 @@
+[package]
+name = "qexed_slot"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+anyhow.workspace = true
+bytes.workspace = true
+serde = { workspace = true, features = ["derive"] }
+crab_nbt = { workspace = true, features = ["serde"] }

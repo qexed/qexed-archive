@@ -1,0 +1,41 @@
+[package]
+name = "qexed_single_server"
+version = "0.1.0"
+edition = "2024"
+
+
+[dependencies]
+flate2.workspace = true
+anyhow.workspace = true
+bytes.workspace = true
+log.workspace = true
+thiserror.workspace = true
+qexed_config.workspace = true
+qexed_core.workspace= true
+qexed_net.workspace= true
+qexed_entity.workspace = true
+qexed_packet.workspace = true
+qexed_packet_macros.workspace = true
+qexed_plugin_macros.workspace = true
+# qexed_base_server.workspace = true 
+once_cell.workspace = true
+rand.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true 
+tklog.workspace = true
+tokio = { workspace = true, features = ["full","rt-multi-thread"] }
+# rust_event.workspace = true
+mongodb.workspace = true
+uuid.workspace = true
+futures-util.workspace = true
+chrono.workspace = true
+bitflags.workspace = true
+crab_nbt.workspace = true
+midly.workspace = true
+cached.workspace = true
+dyn-clone.workspace = true
+async-trait.workspace = true
+futures = { workspace = true, features = ["thread-pool"] }
+crossbeam = "0.8.4"
+dashmap = "6.1.0"
+libm = "0.2.15"

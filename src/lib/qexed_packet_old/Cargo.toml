@@ -1,0 +1,16 @@
+[package]
+name = "qexed_packet"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# 私有库
+qexed_net.workspace = true
+qexed_packet_macros.workspace = true
+# 公共库
+log.workspace = true
+bytes.workspace = true
+anyhow.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+uuid.workspace = true
